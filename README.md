@@ -1,0 +1,1 @@
+This mod allows you to play paint brawl one handed, in order for it to work one of either left or right controllers must be disconnected, to use the mod you must hold down your controllers trigger then release to fire, I know some people don't play paintbrawl but this mod was really just for fun!!
